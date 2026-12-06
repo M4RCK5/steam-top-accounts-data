@@ -9,7 +9,7 @@ This repository contains the top 20 Steam accounts ranked by number of games own
 
 ## Last Updated
 
-Sun Nov 29 09:39:20 UTC 2026
+Sun Dec  6 09:40:19 UTC 2026
 
 ## Note
 
